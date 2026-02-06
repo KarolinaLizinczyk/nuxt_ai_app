@@ -1,0 +1,31 @@
+/* ==========================================
+   TAILWIND CSS v4 DIRECTIVES
+   ========================================== */
+
+/* Tailwind v4 - uproszczona składnia */
+@import "tailwindcss";
+
+/* ==========================================
+   CUSTOM STYLES
+   ========================================== */
+
+/*
+  Poniżej możemy dodawać własne style CSS, jeśli potrzebujemy czegoś, 
+  czego nie da się zrobić za pomocą klas Tailwind
+*/
+
+@layer components {
+  /* Komponent dla karty */
+  .job-card {
+    @apply bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300;
+  }
+  
+  /* Komponent dla przycisku */
+  .btn-primary {
+    @apply px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply px-4 py-2 bg-gray-200 text-gray-800 rounded-lg hover:bg-gray-300 transition-colors;
+  }
+}

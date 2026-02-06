@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Senior Vue 3 Developer",
+    "company": "TechCorp Sp. z o.o.",
+    "location": "Warszawa (hybrydowa)",
+    "status": "wysłane",
+    "applicationDate": "2026-02-01",
+    "salary": "15 000 - 20 000 PLN",
+    "description": "Szukamy doświadczonego Vue 3 developera do zespołu frontend'u. Wymagana minimum 5 lat doświadczenia."
+  },
+  {
+    "id": 2,
+    "title": "Frontend Developer (Vue.js)",
+    "company": "Digital Agency Pro",
+    "location": "Kraków (biuro)",
+    "status": "rozmowa",
+    "applicationDate": "2026-01-28",
+    "salary": "12 000 - 16 000 PLN",
+    "description": "Agencja interaktywna poszukuje Frontend Developera z doświadczeniem w Vue.js i nowoczesnym CSS."
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Developer - Vue specialization",
+    "company": "StartUp Innovations",
+    "location": "Remote (pełny)",
+    "status": "odrzucone",
+    "applicationDate": "2026-01-20",
+    "salary": "10 000 - 14 000 PLN",
+    "description": "Szybko rozwijający się startup szuka JS developera. Stack: Vue 3, Nuxt, TypeScript."
+  },
+  {
+    "id": 4,
+    "title": "Fullstack Developer (Vue + Node)",
+    "company": "Enterprise Solutions Ltd.",
+    "location": "Gdańsk (hybrydowa)",
+    "status": "wysłane",
+    "applicationDate": "2026-02-03",
+    "salary": "16 000 - 22 000 PLN",
+    "description": "Poszukujemy fullstack developera. Frontend: Vue 3, Backend: Node.js. Długoterminowa współpraca."
+  },
+  {
+    "id": 5,
+    "title": "Vue 3 + Nuxt Developer",
+    "company": "Web Masters Co.",
+    "location": "Poznań (biuro)",
+    "status": "wysłane",
+    "applicationDate": "2026-02-04",
+    "salary": "14 000 - 18 000 PLN",
+    "description": "Projektujemy nowoczesne aplikacje webowe. Szukamy Vue 3 + Nuxt specialisty."
+  },
+  {
+    "id": 6,
+    "title": "React & Vue Developer",
+    "company": "Mobile First Studio",
+    "location": "Remote (częściowa)",
+    "status": "wysłane",
+    "applicationDate": "2026-02-02",
+    "salary": "13 000 - 17 000 PLN",
+    "description": "Studio projektowe szuka developera znającego zarówno React jak i Vue. Głównie Vue 3."
+  },
+  {
+    "id": 7,
+    "title": "Chief Frontend Developer",
+    "company": "FinTech Unicorn",
+    "location": "Warszawa (biuro)",
+    "status": "rozmowa",
+    "applicationDate": "2026-01-25",
+    "salary": "22 000 - 28 000 PLN",
+    "description": "Fintech startup szuka lidera zespołu frontend'u. Doświadczenie w zarządzaniu zespołem mile widziane."
+  },
+  {
+    "id": 8,
+    "title": "Junior Vue Developer",
+    "company": "Learning Code Academy",
+    "location": "Remote (pełny)",
+    "status": "wysłane",
+    "applicationDate": "2026-02-05",
+    "salary": "7 000 - 10 000 PLN",
+    "description": "Akademia programowania szuka juniora do projektu edukacyjnego. Idealne dla początkujących."
+  }
+]
