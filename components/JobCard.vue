@@ -11,7 +11,7 @@
   -->
   
   <div
-    class="job-card border-l-4 bg-white text-gray-900 shadow-sm dark:bg-gray-900 dark:text-gray-100"
+    class="job-card border-l-4 bg-white text-gray-900 shadow-sm dark:bg-gray-800 dark:text-gray-100 dark:border dark:border-gray-700 dark:shadow-md dark:ring-1 dark:ring-gray-700/60"
     :class="[statusBorderColor, compact ? 'p-3' : 'p-6']"
   >
     <!-- Górny rząd: Stanowisko i Status -->

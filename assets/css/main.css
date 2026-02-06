@@ -5,6 +5,9 @@
 /* Tailwind v4 - uproszczona składnia */
 @import "tailwindcss";
 
+/* Dark mode w oparciu o klasę .dark na <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* ==========================================
    CUSTOM STYLES
    ========================================== */
